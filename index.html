@@ -1,86 +1,35 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Moda e Autoconhecimento — TCC</title>
-  <meta name="description" content="Projeto de TCC: Moda e autoconhecimento - importância da identidade visual" />
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <title>Moda e Autoconhecimento</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container">
-      <h1>Moda &amp; Autoconhecimento</h1>
-      <p class="subtitle">Importância da identidade visual — TCC</p>
-      <nav>
-        <a href="#home">Início</a>
-        <a href="#identidade">Moda & Identidade</a>
-        <a href="#quiz">Quiz</a>
-        <a href="#contato">Contato</a>
-      </nav>
-    </div>
+  <header>
+    <h1>Moda e Autoconhecimento</h1>
+    <p>Descubra como a moda reflete quem somos e fortalece nossa identidade.</p>
   </header>
 
   <main>
-    <section id="home" class="hero container">
-      <div>
-        <h2>Apresentação do projeto</h2>
-        <p>Este projeto explora como o estilo pessoal e as escolhas de vestuário influenciam o autoconhecimento e a autoestima.</p>
-        <button class="btn" id="saibaMaisBtn">Saiba mais</button>
-      </div>
-      <div class="hero-image" aria-hidden="true"></div>
+    <section>
+      <h2>👗 Estilo e Personalidade</h2>
+      <p>O modo como nos vestimos é uma forma de expressão. As roupas contam histórias, mostram emoções e revelam nossa identidade.</p>
     </section>
 
-    <section id="identidade" class="container card">
-      <h3>Moda e Identidade</h3>
-      <p>A moda funciona como linguagem: por meio das roupas, expressamos valores, humores e aspectos de nossa identidade. A identidade visual ajuda na construção da autoestima e na percepção social.</p>
-      <button class="toggle" data-target="exemplos">Mostrar exemplos</button>
-      <div id="exemplos" class="hidden">
-        <ul>
-          <li><strong>Clássico:</strong> peças atemporais, cores neutras.</li>
-          <li><strong>Moderno:</strong> cortes retos, minimalismo.</li>
-          <li><strong>Criativo:</strong> estampas, sobreposições.</li>
-          <li><strong>Casual:</strong> conforto e praticidade no dia-a-dia.</li>
-        </ul>
-      </div>
+    <section>
+      <h2>💭 Autoconhecimento</h2>
+      <p>Quando entendemos o que gostamos e o que nos faz sentir bem, conseguimos escolher roupas que representam nossa essência.</p>
     </section>
 
-    <section id="quiz" class="container card">
-      <h3>Quiz: que estilo mais combina com você?</h3>
-      <form id="quizForm">
-        <p>Escolha a opção que mais combina com você:</p>
-        <label><input type="radio" name="q1" value="classico" required> Gosto de peças atemporais</label><br>
-        <label><input type="radio" name="q1" value="moderno"> Prefiro linhas limpas e minimalismo</label><br>
-        <label><input type="radio" name="q1" value="criativo"> Amo cores e estampas</label><br>
-        <label><input type="radio" name="q1" value="casual"> Busco conforto sempre</label><br>
-        <div class="center">
-          <button type="submit" class="btn">Ver resultado</button>
-        </div>
-      </form>
-
-      <div id="resultado" class="hidden result-box" role="status" aria-live="polite"></div>
-    </section>
-
-    <section id="contato" class="container card">
-      <h3>Sobre o projeto & Contato</h3>
-      <p>Nome do autor: <span id="autor-nome">[SEU NOME AQUI]</span></p>
-      <p>Instituição: [NOME DA INSTITUIÇÃO]</p>
-
-      <form id="contactForm">
-        <label>Seu nome:<br><input type="text" name="name" required></label><br>
-        <label>Seu e-mail:<br><input type="email" name="email" required></label><br>
-        <label>Mensagem:<br><textarea name="message" rows="4" required></textarea></label><br>
-        <button type="submit" class="btn">Enviar mensagem</button>
-      </form>
-
-      <p class="note">Observação: neste deploy gratuito, o formulário envia apenas uma simulação local. Para receber e-mails, você precisa integrar um serviço (ex: Formspree, Netlify Forms).</p>
+    <section>
+      <h2>✨ Dica</h2>
+      <p>Observe quais cores e estilos fazem você se sentir confiante — isso é o começo do autoconhecimento visual.</p>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <small>© <span id="ano"></span> — Projeto de TCC. Feito por <span id="autor-rodape">[SEU NOME AQUI]</span></small>
-    </div>
+  <footer>
+    <p>Feito por [Seu Nome] — Projeto TCC</p>
   </footer>
 
   <script src="script.js"></script>
